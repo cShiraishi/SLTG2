@@ -1,0 +1,22 @@
+# Arquivos grandes do QSAR
+*.csv
+*.pkl
+*.pgz
+*.pickle
+*.gz
+*.zip
+*.sdf
+*.mol2
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Stoplight
+Stoplight/models/
+Stoplight/*.pkl
+
+# MacOS
+.DS_Store
+
